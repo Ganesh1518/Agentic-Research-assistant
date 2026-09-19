@@ -1,0 +1,19 @@
+streamlit==1.64.0
+google-genai==2.24.0
+chromadb==1.5.9
+sentence-transformers==6.1.0
+rank-bm25==0.2.2
+requests==2.34.2
+pydantic==2.13.5
+pydantic-settings==2.15.0
+presidio-analyzer==2.2.364
+presidio-anonymizer==2.2.364
+spacy==3.8.16
+mcp>=1.30,<2
+pymupdf==1.28.2
+
+# Evaluation (run_eval.py). ragas 0.4.3 fails to import with
+# langchain-community>=0.4, so keep these pinned together.
+ragas==0.4.3
+langchain-community==0.3.31
+langchain-google-genai==2.1.12

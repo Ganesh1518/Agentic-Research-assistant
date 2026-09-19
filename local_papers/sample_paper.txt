@@ -1,0 +1,2 @@
+Title: Direct Preference Optimization for Language Model Alignment
+Abstract: Direct Preference Optimization (DPO) simplifies LLM alignment by eliminating the need for a standalone reward model. By reparameterizing the reward function in terms of the policy itself, DPO optimizes language models directly using pairwise human preference data via a closed-form implicit reward.
